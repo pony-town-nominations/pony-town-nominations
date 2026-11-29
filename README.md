@@ -278,3 +278,11 @@ Characters can be repeated; they're not singular.**
 [Qixinggx](https://github.com/Qixinggx) is pony town's **GANYU**‼️
 
 [URAV1TY](https://github.com/URAV1TY) is pony town's **STARFIRE**‼️
+
+[KayleighJudas](https://github.com/KayleighJudas) is pony town's **VIKTOR (ARCANE)**‼️
+
+[KayleighJudas](https://github.com/KayleighJudas) is pony town's **MACHINE HERALD (LEAGUE OF LEGENDS)**‼️
+
+[kiwiconiccc](https://github.com/kiwiconiccc) is pony town's **KUSUO SAIKI**‼️
+
+[literallyharkness](https://github.com/literallyharkness) is pony town's **AGATHA HARKNESS**‼️
