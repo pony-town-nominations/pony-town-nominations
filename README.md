@@ -294,3 +294,9 @@ Characters can be repeated; they're not singular.**
 [sweet-kitty](https://github.com/sweet-kitty) is pony town's **PLANETLORD (UNSTABLE UNIVERSE SMP)**‼️
 
 [sweetdovey](https://github.com/sweetdovey) is pony town's **ONE (BATTLE FOR DREAM ISLAND)**‼️
+
+[spirituallyviolet](https://github.com/spirituallyviolet) is pony town's **CRONUS AMPORA**‼️
+
+[farronhart](https://github.com/farronhart) is pony town's **EVAN TOWNSHEND (FINAL FANTASY VII)**‼️
+
+[YakultPawz](https://github.com/YakultPawz) is pony town's **FLYTE (DANDY'S WORLD)**‼️
