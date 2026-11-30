@@ -286,3 +286,11 @@ Characters can be repeated; they're not singular.**
 [kiwiconiccc](https://github.com/kiwiconiccc) is pony town's **KUSUO SAIKI**‼️
 
 [literallyharkness](https://github.com/literallyharkness) is pony town's **AGATHA HARKNESS**‼️
+
+[URAV1TY](https://github.com/URAV1TY) is pony town's **MARCH 7TH (HONKAI STAR RAIL)**‼️
+
+[STEVER0GERS](https://github.com/STEVER0GERS) is pony town's **STEVE ROGERS**‼️
+
+[sweet-kitty](https://github.com/sweet-kitty) is pony town's **PLANETLORD (UNSTABLE UNIVERSE SMP)**‼️
+
+[sweetdovey](https://github.com/sweetdovey) is pony town's **ONE (BATTLE FOR DREAM ISLAND)**‼️
