@@ -300,3 +300,5 @@ Characters can be repeated; they're not singular.**
 [farronhart](https://github.com/farronhart) is pony town's **EVAN TOWNSHEND (FINAL FANTASY VII)**‼️
 
 [YakultPawz](https://github.com/YakultPawz) is pony town's **FLYTE (DANDY'S WORLD)**‼️
+
+[dollachyreiss](https://github.com/dollachyreiss) and [RE1GNEIVN](https://github.com/RE1GNEIVN) are pony town's **SATOKO KIRIGAYA AND SHINPEI GOTO (FIREFLY WEDDING)**‼️
