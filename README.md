@@ -302,3 +302,17 @@ Characters can be repeated; they're not singular.**
 [YakultPawz](https://github.com/YakultPawz) is pony town's **FLYTE (DANDY'S WORLD)**‼️
 
 [dollachyreiss](https://github.com/dollachyreiss) and [RE1GNEIVN](https://github.com/RE1GNEIVN) are pony town's **SATOKO KIRIGAYA AND SHINPEI GOTO (FIREFLY WEDDING)**‼️
+
+[chIoroform](chIoroform) is pony town's **DOCTOR STRANGE**‼️
+
+[CherrieJam](https://github.com/CherrieJam) is pony town's **WINDBLADE (TRANSFORMERS)**‼️
+
+[f1refist](https://github.com/f1refist) is pony town's **PORTGAS D. ACE**‼️
+
+[WanderersWife](https://github.com/WanderersWife) is pony town's **KUNIKUZUSHI**‼️
+
+[WanderersWife](https://github.com/WanderersWife) is pony town's **BALLADEER (GENSHIN)**‼️
+
+[FINN-WILLIKERS](https://github.com/FINN-WILLIKERS) is pony town's **FINN (DANDY'S WORLD)**‼️
+
+[tellthatmick](https://github.com/tellthatmick) is pony town's **JAY MERRICK (MARBLE HORNETS)**‼️
