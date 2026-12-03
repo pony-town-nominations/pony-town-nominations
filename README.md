@@ -330,3 +330,5 @@ Characters can be repeated; they're not singular.**
 [Aspenolia](https://github.com/Aspenolia) is pony town's **LORD AZUREWRATH (VOIDTALES)**‼️
 
 [S0larSicle](https://github.com/S0larSicle) is pony town's **FACTY (FACT ATTACK ADVENTURES)**‼️
+
+[CuteAngeliee](https://github.com/CuteAngeliee) is pony town's **INFINITE THE JACKAL**‼️
