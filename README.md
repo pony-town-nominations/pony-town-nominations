@@ -316,3 +316,17 @@ Characters can be repeated; they're not singular.**
 [FINN-WILLIKERS](https://github.com/FINN-WILLIKERS) is pony town's **FINN (DANDY'S WORLD)**‼️
 
 [tellthatmick](https://github.com/tellthatmick) is pony town's **JAY MERRICK (MARBLE HORNETS)**‼️
+
+[Y1NGXING](https://github.com/Y1NGXING) is pony town's **BLADE (HONKAI STAR RAIL)**‼️
+
+[Y1NGXING](https://github.com/Y1NGXING) is pony town's **MORTENAX BLADE (HONKAI STAR RAIL)**‼️
+
+[AdiosT0reador](https://github.com/AdiosT0reador) is pony town's **BLACK SAPPHIRE COOKIE**‼️
+
+[s6toru](https://github.com/s6toru) is pony town's **SATORU GOJO**‼️
+
+[soomiboo](https://github.com/soomiboo) is pony town's **SHOKO IEIRI**‼️
+
+[Aspenolia](https://github.com/Aspenolia) is pony town's **LORD AZUREWRATH (VOIDTALES)**‼️
+
+[S0larSicle](https://github.com/S0larSicle) is pony town's **FACTY (FACT ATTACK ADVENTURES)**‼️
