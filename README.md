@@ -2,7 +2,7 @@
 **Irregular updates. We will send an answer with a check mark "✅" when we see and nominate your message.
 Rules: 
 Someone can be nominated more than once;
-Characters can be repeated; they're not singular.**
+# Characters can be repeated; they're not singular.**
 
 **If your nomination isn't listed, even after people sent messages after you and they are, we couldn't find your github. Make sure to re-send the message and check if there's something wrong**
 
@@ -185,7 +185,7 @@ Characters can be repeated; they're not singular.**
 
 [Grimembrace](https://github.com/Grimembrace) is pony town's **THE CELESTIAL (NULLSCAPE)**‼️
 
-[980S](https://github.com/980s) and [kagekauu](https://github.com/kagekauu) are pony town's **KYLE BROFLOVSKI AND ERIC CARTMAN**‼️
+[ElvenRuler](https://github.com/ElvenRuler) and [saiiyori](https://github.com/saiiyori) are pony town's **KYLE BROFLOVSKI AND ERIC CARTMAN**‼️
 
 [sicklyrose](https://github.com/sicklyrose) and [TravisTheRapid](https://github.com/TravisTheRapid) are pony town's **DEVIN WOLF AND TRAVIS RAPID (THE MOON I ROT BEHIND)**‼️
 
@@ -332,3 +332,25 @@ Characters can be repeated; they're not singular.**
 [S0larSicle](https://github.com/S0larSicle) is pony town's **FACTY (FACT ATTACK ADVENTURES)**‼️
 
 [CuteAngeliee](https://github.com/CuteAngeliee) is pony town's **INFINITE THE JACKAL**‼️
+
+[HerWordsKill](https://github.com/HerWordsKill) is pony town's **PROMPTO ARGENTUM**‼️
+
+[cozywarmth](https://github.com/cozywarmth) is pony town's **OSAMU DAZAI**‼️
+
+[sa9arata](https://github.com/sa9arata) is pony town's **SAPARATA (MINECRAFT YOUTUBE)**‼️
+
+[pawslennon](https://github.com/pawslennon) is pony town's **JOHN LENNON**‼️
+
+[forgedshadows](https://github.com/forgedshadows) is pony town's **RUMIA (TOUHOU PROJECT)**‼️
+
+[TheLongLongHoliday](https://github.com/TheLongLongHoliday) is pony town's **LIEUTENANT COMMANDER DATA (STAR TREK)**‼️
+
+[peepzoz](https://github.com/peepzoz) is pony town's **MOOMINTROLL**‼️
+
+[OHBUNNYBUNNY1](https://github.com/OHBUNNYBUNNY1) is pony town's **WIFIES**‼️
+
+[OHBUNNYBUNNY1](https://github.com/OHBUNNYBUNNY1) is pony town's **VERONICA HURLEY**‼️
+
+[ruskaromas](https://github.com/ruskaromas) is pony town's **PATRICK JANE**‼️
+
+[1luvcoffee](https://github.com/1luvcoffee) is pony town's **TWEEK TWEAK**‼️
