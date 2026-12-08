@@ -8,6 +8,8 @@ Someone can be nominated more than once;
 
 **[Nominate someone](https://nominationspt.atabook.org/?page=1) (do not spam)**
 
+**[Report someone](https://ponytownnominations.straw.page)**
+
 **UPDATE:** ultimately things have been quite difficult for me. thank you for all the requests. They help me distracting myself, and they turned out to be something I enjoyed doing. thanks for all the support, guys :)
 
 # START OF THE LIST
