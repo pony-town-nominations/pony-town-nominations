@@ -356,3 +356,17 @@ Someone can be nominated more than once;
 [ruskaromas](https://github.com/ruskaromas) is pony town's **PATRICK JANE**‼️
 
 [1luvcoffee](https://github.com/1luvcoffee) is pony town's **TWEEK TWEAK**‼️
+
+[T0R4X](https://github.com/T0R4X) and [SwansSorrow](https://github.com/SwansSorrow) are pony town's **MEDIC AND SPY (TEAM FORTRESS 2)**‼️
+
+[hexstrap](https://github.com/hexstrap) is pony town's **AMITY BLIGHT**‼️
+
+  [B00SF3R](https://github.com/B00SF3R) is pony town's **BOOSFER (MINECRAFT YOUTUBE)**‼️
+
+  [mimizzx](https://github.com/mimizzx) is pony town's **TICCI TOBY**‼️
+
+  [cycletorturesweet](https://github.com/cycletorturesweet) is pony town's **HOMICIDAL LIU**‼️
+
+  [juststayap4rt](https://github.com/juststayap4rt) is pony town's **TIM WRIGHT, AKA MASKY (MARBLE HORNETS)**‼️
+
+  [nonexistencies](https://github.com/nonexistencies) is pony town's **BRIAN THOMAS, AKA HOODY (MARBLE HORNETS)**‼️
