@@ -121,7 +121,7 @@ Someone can be nominated more than once;
 
 [sugar-coatedtoast](https://github.com/sugar-coatedtoast) is pony town's **SPOKEISHERE**‼️
 
-[sharpestvictory](https://github.com/sharpestvictory), [ PinkInTheNight-FMNC](https://github.com/PinkInTheNight-FMNC), [NocturnalWhisper](https://github.com/NocturnalWhisper) and [hollylace](https://github.com/hollylace) are pony town's **EVIL ATTACK ADVENTURES**‼️
+[sharpestvictory](https://github.com/sharpestvictory), [ PinkInTheNight-FMNC](https://github.com/PinkInTheNight-FMNC), [NocturnalWhisper](https://github.com/NocturnalWhisper) and [rubybunnie](https://github.com/rubybunnie) are pony town's **EVIL ATTACK ADVENTURES**‼️
 
 [NocturnalWhisper](https://github.com/NocturnalWhisper) is pony town's **SKID'S DAD (SPOOKY MONTH)**‼️
 
@@ -370,3 +370,29 @@ Someone can be nominated more than once;
   [juststayap4rt](https://github.com/juststayap4rt) is pony town's **TIM WRIGHT, AKA MASKY (MARBLE HORNETS)**‼️
 
   [nonexistencies](https://github.com/nonexistencies) is pony town's **BRIAN THOMAS, AKA HOODY (MARBLE HORNETS)**‼️
+
+  [scythe-phightingl0ver](https://github.com/scythe-phightingl0ver) is pony town's **MEJIRO BRIGHT**‼️
+
+  [N0VALIT3](https://github.com/N0VALIT3) is pony town's **BISQUEKIT (PHIGHTING)**‼️
+
+ [N0VALIT3](https://github.com/N0VALIT3) is pony town's **EGGCHAN**‼️
+
+ [minvtetech](https://github.com/minvtetech) is pony town's **MINUTETECH**‼️
+
+ [Spongey](https://github.com/evilmaxswiltedrose) is pony town's **CHEEKY CHOCOLATE (SHOPKINS)**‼️
+
+ [saiiyori](https://github.com/saiiyori) is pony town's **CELESTIA LUDENBERG**‼️
+
+ [Trickzterrr](https://github.com/Trickzterrr) is pony town's **ULTRON**‼️
+
+ [ChanceInMyBed](https://github.com/ChanceInMyBed) is pony town's **ITRAPPED**‼️
+
+ [ChanceInMyBed](https://github.com/ChanceInMyBed) is pony town's **JEREMY (TEAM FORTRESS 2)**‼️
+
+[Whimiscott4](https://github.com/Whimiscott4) is pony town's **TODD THE TURNIP (CLEANING SIMULATOR)**‼️
+
+[makotoyukiwoof](https://github.com/makotoyukiwoof) is pony town's **ROBBIE REYES**‼️
+
+[vxgetaics](https://github.com/vxgetaics) is pony town's **VEGETA**‼️
+
+[shotgunsinners](https://github.com/shotgunsinners) is pony town's **KAEYA**‼️
