@@ -396,3 +396,23 @@ Someone can be nominated more than once;
 [vxgetaics](https://github.com/vxgetaics) is pony town's **VEGETA**‼️
 
 [shotgunsinners](https://github.com/shotgunsinners) is pony town's **KAEYA**‼️
+
+[evbomc](https://github.com/evbomc) is pony town's **KENNY MCCORMICK**‼️
+
+[pupphen](https://github.com/pupphen) is pony town's **WIFIES (UNSTABLE UNIVERSE SMP)**‼️
+
+[wingedcalamity](https://github.com/wingedcalamity) is pony town's **ABSOL**‼️
+
+[TIDE11Q](https://github.com/TIDE11Q) is pony town's **PHAINON (HONKAI STAR RAIL)**‼️
+
+[siIenthiII](https://github.com/siIenthiII) is pony town's **MALLORINA (ROBLOX MYTH)**‼️
+
+[LENSLESSMARK](https://github.com/LENSLESSMARK) is pony town's **LENSLESS MARK (INVINCIBLE)**‼️
+
+[purgatorysilverstar](https://github.com/purgatorysilverstar) is pony town's **MAGNETO**‼️
+
+[casinosdebt](https://github.com/casinosdebt) is pony town's **LANCE (FORSAKEN)**‼️
+
+[Theamountoftearsiveunshed](https://github.com/Theamountoftearsiveunshed) is pony town's **NOELLE HOLIDAY**‼️
+
+[Travvissrapidd](https://github.com/Travvissrapidd) is pony town's **JEREMY (TEAM FORTRESS 2)**‼️
