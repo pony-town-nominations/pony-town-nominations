@@ -291,7 +291,7 @@ Someone can be nominated more than once;
 
 [URAV1TY](https://github.com/URAV1TY) is pony town's **MARCH 7TH (HONKAI STAR RAIL)**‼️
 
-[STEVER0GERS](https://github.com/STEVER0GERS) is pony town's **STEVE ROGERS**‼️
+[SorrowfulLove](https://github.com/SorrowfulLove) is pony town's **STEVE ROGERS**‼️
 
 [sweet-kitty](https://github.com/sweet-kitty) is pony town's **PLANETLORD (UNSTABLE UNIVERSE SMP)**‼️
 
@@ -416,3 +416,5 @@ Someone can be nominated more than once;
 [Theamountoftearsiveunshed](https://github.com/Theamountoftearsiveunshed) is pony town's **NOELLE HOLIDAY**‼️
 
 [Travvissrapidd](https://github.com/Travvissrapidd) is pony town's **JEREMY (TEAM FORTRESS 2)**‼️
+
+[blindidolworship](https://github.com/blindidolworship) is pony town's **WALLTER (REGRETEVATOR)**‼️
