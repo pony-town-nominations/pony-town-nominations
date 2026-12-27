@@ -29,7 +29,7 @@ Someone can be nominated more than once;
 
 [purefatal](https://github.com/purefatal) is pony town's **SCARAMOUCHE**‼️
 
-[s9oke](https://github.com/s9oke) is pony town's **ROSHAMBOGAMES**‼️
+[spokefied](https://github.com/spokefied) is pony town's **ROSHAMBOGAMES**‼️
 
 [exorpirate](https://github.com/exorpirate) is pony town's **MEDKIT (PHIGHTING)**‼️
 
@@ -187,7 +187,7 @@ Someone can be nominated more than once;
 
 [Grimembrace](https://github.com/Grimembrace) is pony town's **THE CELESTIAL (NULLSCAPE)**‼️
 
-[ElvenRuler](https://github.com/ElvenRuler) and [saiiyori](https://github.com/saiiyori) are pony town's **KYLE BROFLOVSKI AND ERIC CARTMAN**‼️
+[ElvenRuler](https://github.com/ElvenRuler) and [Saiiyori](https://github.com/saiiyori) are pony town's **KYLE BROFLOVSKI AND ERIC CARTMAN**‼️
 
 [sicklyrose](https://github.com/sicklyrose) and [TravisTheRapid](https://github.com/TravisTheRapid) are pony town's **DEVIN WOLF AND TRAVIS RAPID (THE MOON I ROT BEHIND)**‼️
 
@@ -381,7 +381,7 @@ Someone can be nominated more than once;
 
  [Spongey](https://github.com/evilmaxswiltedrose) is pony town's **CHEEKY CHOCOLATE (SHOPKINS)**‼️
 
- [saiiyori](https://github.com/saiiyori) is pony town's **CELESTIA LUDENBERG**‼️
+ [saiiyori](https://github.com/saiiyori) is pony town's **WENDY TESTABURGER**‼️
 
  [Trickzterrr](https://github.com/Trickzterrr) is pony town's **ULTRON**‼️
 
@@ -418,3 +418,41 @@ Someone can be nominated more than once;
 [Travvissrapidd](https://github.com/Travvissrapidd) is pony town's **JEREMY (TEAM FORTRESS 2)**‼️
 
 [blindidolworship](https://github.com/blindidolworship) is pony town's **WALLTER (REGRETEVATOR)**‼️
+
+[hug0vlad](https://github.com/hug0vlad) is pony town's **HUGO VLAD (ZENLESS ZONE ZERO)**‼️
+
+[BlossomingBullet](https://github.com/BlossomingBullet) is pony town's **JINX (ARCANE)**‼️
+
+[theemotionalside](https://github.com/theemotionalside) is pony town's **HEART (CHONNY'S CHARMING CHAOS COMPENDIUM)**‼️
+
+[URAV1TY](https://github.com/URAV1TY) is pony town's **AMY ROSE**‼️
+
+[Gajushi-TsM](https://github.com/Gajushi-TsM) is pony town's **TRAFALGAR D. WATER LAW**‼️
+
+[damon-hill](https://github.com/damon-hill) is pony town's **DAMON HILL**‼️
+
+[ANTlHERO](https://github.com/ANTlHERO) is pony town's **LUCIA CAMINOS (GTA VI)**‼️
+
+[ChanceInMyBed](https://github.com/ChanceInMyBed) and [sweetprecision](https://github.com/sweetprecision) are pony town's **SNIPER AND SOLDIER, AKA MUTUALLY ASSURED DESTRUCTION (TEAM FORTRESS 2)**‼️
+
+[noinoons](https://github.com/noinoons) is pony town's **SOUR CREAM AND ONION CHIPS**‼️
+
+[TutuNotFound](https://github.com/TutuNotFound) is piny town's **FANNY (BATTLE FOR DREAM ISLAND)**‼️
+
+[c4stleofcrows](https://github.com/c4stleofcrows) is pony town's **ACE THE BAT-HOUND**‼️
+
+[selev3r](https://github.com/selev3r) is pony town's **SELEVER (FRIDAY NIGHT FUNKIN')**‼️
+
+[dandycusdancifer](https://github.com/dandycusdancifer) is pony town's **DANDY (DANDY'S WORLD)**‼️
+
+[dandycusdancifer](https://github.com/dandycusdancifer) is pony town's **SHRIMPO (DANDY'S WORLD)**‼️
+
+[bxlletsandbats](https://github.com/bxlletsandbats) is pony town's **GERARD WAY**‼️
+
+[xtwotime](https://github.com/xtwotime) is pony town's **TWO TIME (FORSAKEN)**‼️
+
+[CinnamonSwirlHaze](https://github.com/CinnamonSwirlHaze) is pony town's **WAXWELL (DANDY'S WORLD)**‼️
+
+[ivokltz](https://github.com/ivokltz) is pony town's **TOM KAULITZ (TOKIO HOTEL)**‼️
+
+[NikaMokochi](https://github.com/NikaMokochi) is pony town's **YOZORA (KINGDOM HEARTS)**‼️
